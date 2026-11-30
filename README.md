@@ -76,6 +76,17 @@ Today I work across the modern web stack (TypeScript, Next.js, React, Node.js) a
       <p><a href="https://github.com/rtorcato/video-ai"><img src="icons/links/github.svg" width="20" height="20" alt="video-ai on GitHub" /></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/design-ai"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/design-ai-dark.svg" />
+        <img src="icons/design-ai.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/design-ai"><strong>design-ai</strong></a><br />
+      Agent skills for design: web and UI design, motion, and image generation (ComfyUI, Draw Things).</p>
+      <p><a href="https://github.com/rtorcato/design-ai"><img src="icons/links/github.svg" width="20" height="20" alt="design-ai on GitHub" /></a></p>
+    </td>
+  </tr>
 </table>
 
 Open-source TypeScript and Swift packages. They share the same conventions and release pipeline. More at [torcato.dev](https://torcato.dev).
