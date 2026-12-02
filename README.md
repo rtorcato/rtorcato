@@ -43,7 +43,7 @@ Today I work across the modern web stack (TypeScript, Next.js, React, Node.js) a
         <img src="icons/homelab-nut.svg" width="40" height="40" align="left" alt="" />
       </picture></a>
       <p><a href="https://rtorcato.github.io/homelab-nut/"><strong>homelab-nut</strong></a><br />
-      Homelab UPS / NUT shutdown automation.<br /><img src="icons/spacer.svg" width="2000" height="22" alt="" /></p>
+      UPS / NUT shutdown automation for the homelab.<br /><img src="icons/spacer.svg" width="2000" height="22" alt="" /></p>
       <p><a href="https://rtorcato.github.io/homelab-nut/"><img src="icons/links/docs.svg" width="20" height="20" alt="homelab-nut docs" /></a>&emsp;<a href="https://github.com/rtorcato/homelab-nut"><img src="icons/links/github.svg" width="20" height="20" alt="homelab-nut on GitHub" /></a></p>
     </td>
     <td width="50%" valign="top">
@@ -63,20 +63,25 @@ Today I work across the modern web stack (TypeScript, Next.js, React, Node.js) a
         <img src="icons/buzz-dashboard.svg" width="40" height="40" align="left" alt="" />
       </picture></a>
       <p><a href="https://docs.torcato.dev/buzz-dashboard/"><strong>buzz-dashboard</strong></a><br />
-      Read-only view of a Buzz agent hive: what is running and what needs you.</p>
+      Dashboard for the Buzz hive.</p>
       <p><a href="https://docs.torcato.dev/buzz-dashboard/"><img src="icons/links/docs.svg" width="20" height="20" alt="buzz-dashboard docs" /></a></p>
     </td>
+  </tr>
+</table>
+
+### Skills
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/rtorcato/video-ai"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="icons/video-ai-dark.svg" />
         <img src="icons/video-ai.svg" width="40" height="40" align="left" alt="" />
       </picture></a>
       <p><a href="https://github.com/rtorcato/video-ai"><strong>video-ai</strong></a><br />
-      Agent skills for explainer videos: HTML scenes, ffmpeg, and editable DaVinci Resolve timelines.</p>
+      Agent skills for explainer videos: HTML scenes, ffmpeg and editable DaVinci Resolve timelines.</p>
       <p><a href="https://github.com/rtorcato/video-ai"><img src="icons/links/github.svg" width="20" height="20" alt="video-ai on GitHub" /></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/rtorcato/design-ai"><picture>
         <source media="(prefers-color-scheme: dark)" srcset="icons/design-ai-dark.svg" />
@@ -87,13 +92,24 @@ Today I work across the modern web stack (TypeScript, Next.js, React, Node.js) a
       <p><a href="https://github.com/rtorcato/design-ai"><img src="icons/links/github.svg" width="20" height="20" alt="design-ai on GitHub" /></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/print3d-ai"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/print3d-ai-dark.svg" />
+        <img src="icons/print3d-ai.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/print3d-ai"><strong>print3d-ai</strong></a><br />
+      Agent skills for 3D printing: parametric models, mesh checks, slicing and Bambu printer control.</p>
+      <p><a href="https://github.com/rtorcato/print3d-ai"><img src="icons/links/github.svg" width="20" height="20" alt="print3d-ai on GitHub" /></a></p>
+    </td>
+  </tr>
 </table>
+
+### Libraries
 
 Open-source TypeScript and Swift packages. They share the same conventions and release pipeline. More at [torcato.dev](https://torcato.dev).
 
 <!-- Taglines come from shared-docs src/family.ts. Icons in icons/ are copies of each repo's apps/docs/static/img/logo-dark.svg (dark) and logo.svg (light); update them here when the marks change. -->
-
-### Libraries
 
 <table>
   <tr>
