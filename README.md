@@ -102,6 +102,15 @@ Today I work across the modern web stack (TypeScript, Next.js, React, Node.js) a
       Agent skills for 3D printing: parametric models, mesh checks, slicing and Bambu printer control.</p>
       <p><a href="https://github.com/rtorcato/print3d-ai"><img src="icons/links/github.svg" width="20" height="20" alt="print3d-ai on GitHub" /></a></p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/sound-ai"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/sound-ai-dark.svg" />
+        <img src="icons/sound-ai.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/sound-ai"><strong>sound-ai</strong></a><br />
+      Agent skills for audio: voice, music and SFX, cleanup, transcription.</p>
+      <p><a href="https://github.com/rtorcato/sound-ai"><img src="icons/links/github.svg" width="20" height="20" alt="sound-ai on GitHub" /></a></p>
+    </td>
   </tr>
 </table>
 
