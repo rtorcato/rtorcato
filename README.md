@@ -116,9 +116,9 @@ Today I work across the modern web stack (TypeScript, Next.js, React, Node.js) a
 
 ### Libraries
 
-Open-source TypeScript and Swift packages. They share the same conventions and release pipeline. More at [torcato.dev](https://torcato.dev).
+Open-source packages in TypeScript, Swift, Kotlin, Python, Go and Rust, built on the same conventions. Those marked <code>pre-v1</code> have nothing published yet. More at [torcato.dev](https://torcato.dev).
 
-<!-- Taglines come from shared-docs src/family.ts. Icons in icons/ are copies of each repo's apps/docs/static/img/logo-dark.svg (dark) and logo.svg (light); update them here when the marks change. -->
+<!-- Taglines come from shared-docs src/family.ts. Icons in icons/ are copies of each repo's apps/docs/static/img/logo-dark.svg (dark) and logo.svg (light); update them here when the marks change. The pre-v1 repos have no docs logo yet: their icons are built from the brand-kit favicons (pre-v1-brands). -->
 
 <table>
   <tr>
@@ -199,6 +199,57 @@ Open-source TypeScript and Swift packages. They share the same conventions and r
       <p><a href="https://docs.torcato.dev/swift-common/"><strong>swift-common</strong></a><br />
       SwiftUI package of reusable views and helpers to build apps faster.</p>
       <p><a href="https://docs.torcato.dev/swift-common/"><img src="icons/links/docs.svg" width="20" height="20" alt="swift-common docs" /></a>&emsp;<a href="https://github.com/rtorcato/swift-common"><img src="icons/links/github.svg" width="20" height="20" alt="swift-common on GitHub" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/android-common"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/android-common-dark.svg" />
+        <img src="icons/android-common.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/android-common"><strong>android-common</strong></a> <code>pre-v1</code><br />
+      Jetpack Compose and Kotlin helpers for building native Android apps quicker.</p>
+      <p><a href="https://github.com/rtorcato/android-common"><img src="icons/links/github.svg" width="20" height="20" alt="android-common on GitHub" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/ai-common"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/ai-common-dark.svg" />
+        <img src="icons/ai-common.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/ai-common"><strong>ai-common</strong></a> <code>pre-v1</code><br />
+      TypeScript building blocks for AI apps: providers, streaming, tool calls and cost tracking.</p>
+      <p><a href="https://github.com/rtorcato/ai-common"><img src="icons/links/github.svg" width="20" height="20" alt="ai-common on GitHub" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/py-common"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/py-common-dark.svg" />
+        <img src="icons/py-common.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/py-common"><strong>py-common</strong></a> <code>pre-v1</code><br />
+      Python helpers for building CLIs and AI media tools quicker.</p>
+      <p><a href="https://github.com/rtorcato/py-common"><img src="icons/links/github.svg" width="20" height="20" alt="py-common on GitHub" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/go-common"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/go-common-dark.svg" />
+        <img src="icons/go-common.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/go-common"><strong>go-common</strong></a> <code>pre-v1</code><br />
+      Go packages for building CLIs and services quicker.</p>
+      <p><a href="https://github.com/rtorcato/go-common"><img src="icons/links/github.svg" width="20" height="20" alt="go-common on GitHub" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rtorcato/rust-common"><picture>
+        <source media="(prefers-color-scheme: dark)" srcset="icons/rust-common-dark.svg" />
+        <img src="icons/rust-common.svg" width="40" height="40" align="left" alt="" />
+      </picture></a>
+      <p><a href="https://github.com/rtorcato/rust-common"><strong>rust-common</strong></a> <code>pre-v1</code><br />
+      Rust crates for building CLIs and services quicker.</p>
+      <p><a href="https://github.com/rtorcato/rust-common"><img src="icons/links/github.svg" width="20" height="20" alt="rust-common on GitHub" /></a></p>
     </td>
   </tr>
 </table>
